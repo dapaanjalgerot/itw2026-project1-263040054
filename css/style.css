@@ -18,13 +18,26 @@ body {
 }
 .hero-header{
   text-align: center;
-  padding: 50px;
-  background-color: rgba(0, 0, 0, 0.5);
-  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 
 }         
 .project-image{
   display: block;
   margin: 20px auto;
   max-width: 100%;
+}
+nav ul {
+ display: flex;
+ flex-direction: row;
+ gap: 25px;
+ list-style-type: none;
+ padding: 0;
+ margin: 0;
+ justify-content: center;
+}
+nav ul li {
+  list-style: none;
 }

@@ -50,3 +50,6 @@ nav ul {
 nav ul li {
   list-style: none;
 }
+section {
+  scroll-margin-top: 80px;
+}

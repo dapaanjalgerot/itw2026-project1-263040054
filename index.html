@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portofolio</title>
+  <meta name="description" content="Portofolio Ahmad Musyaffa Muzakir, mahasiswa Teknik Informatika Universitas Pasundan yang belajar HTML dan CSS.">
+  <title>Portofolio - Ahmad Musyaffa Muzakir</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -20,67 +21,78 @@
       </ul>
     </nav>
   </header>
+
   <main>
+    <section id="home">
+      <h2>Home</h2>
+      <div class="hero-content">
+        <img src="img/hero.webp" alt="Foto Ahmad Musyaffa Muzakir" class="profile-image">
+        <p>Halo, saya Ahmad Musyaffa Muzakir, mahasiswa Universitas Pasundan jurusan Teknik Informatika yang suka desain dan lagi mendalami web.</p>
+      </div>
+    </section>
 
-  <section id="home">
-    <h2>Home</h2>
-    <div class="hero-content">
-      <p>Halo, Saya Ahmad Musyaffa Muzakir
-Mahasiswa universitas pasundan jurusan teknik informatika yang suka desain dan lagi mendalami web.</p>
-<img src="assets/img/hero.webp" alt="Foto Saya" class="profile-image"/>
-</div>
-  </section>
+    <section id="about">
+      <h2>About</h2>
+      <div class="about-content">
+        <p>Halo! Aku Ahmad Musyaffa Muzakir, mahasiswa Teknik Informatika Universitas Pasundan. Aku suka dunia desain, dan sekarang lagi belajar HTML dan CSS supaya desainku bisa jadi website sungguhan. Ke depannya, aku ingin jadi web developer yang karyanya enak dilihat dan mudah dipakai.</p>
+      </div>
+    </section>
 
-  <section id="about">
-    <h2>About</h2>
-    <div class="about-content">
-    <p>Halo! Aku Ahmad Musyaffa Muzakir, mahasiswa Teknik Informatika Universitas Pasundan. Aku suka dunia desain, dan sekarang lagi belajar HTML dan CSS supaya desainku bisa jadi website sungguhan. Ke depannya, aku ingin jadi web developer yang karyanya enak dilihat dan mudah dipakai.</p>
-    </div>
-  </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-content">
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+        </ul>
+      </div>
+    </section>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills-content">
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-      </ul>
-    </div>
-  </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-content">
+        <article class="project-card">
+          <img src="img/project-1.png" alt="Website Profil Hindia" class="project-image">
+          <h3><a href="#">Website Profil Hindia</a></h3>
+          <p>Website profil tentang Hindia, proyek solo Baskara Putra, dengan genre Indie, Alternative, dan Indonesian Pop. Dibuat menggunakan HTML dan CSS dengan tampilan kartu, foto profil berbentuk lingkaran, dan label genre berbentuk pill.</p>
+        </article>
 
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="projects-content">
-      <ul>
-        <li><a href="#">Project 1</a></li>
-        <li><a href="#">Project 2</a></li>
-        <li><a href="#">Project 3</a></li>
-      </ul>
-      <img src="assets/img/Screenshot 2026-12-26 120926.png" alt="Project Image" class="project-image"/>
-      <img src="assets/img/Screenshot 2026-12-26 121017.png" alt="Project Image" class="project-image"/>
-      <img src="assets/img/Screenshot 2026-12-26 225321.png" alt="Project Image" class="project-image"/>
-    </div>
-  </section>
+        <article class="project-card">
+          <img src="img/project-2.png" alt="Tutorial Membuat Bubur Ayam" class="project-image">
+          <h3><a href="#">Tutorial Membuat Bubur Ayam</a></h3>
+          <p>Halaman resep tutorial membuat bubur ayam yang dibuat dengan HTML, menampilkan deskripsi, daftar bahan-bahan, langkah cara membuat, dan tips memasak. Latihan menggunakan heading, list bersarang, dan ordered list untuk urutan langkah.</p>
+        </article>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <div class="contact-content">
-      <p>Email: storedaffa92@gmail.com</p>
-      <p>Phone: 081410699685</p>
-      <form>
-        <label for="nama">nama:</label>
-        <input type="text" id="nama"
-        name="nama" required>
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required>
-        <label for="pesan">Pesan:</label>
-        <textarea id="pesan" name="pesan" required></textarea>
-        <button type="submit">Kirim</button>
-      </form>
-    </div>
-  </section>
-</main>
-<footer>
+        <article class="project-card">
+          <img src="img/project-3.png" alt="Kartu Produk Adidas Series City" class="project-image">
+          <h3><a href="#">Kartu Produk Adidas Series City</a></h3>
+          <p>Kartu produk e-commerce sepatu Adidas Birmingham Series City yang dibuat dengan HTML dan CSS, menampilkan foto produk, harga diskon, pilihan ukuran, dan tombol tambah ke keranjang. Latihan membuat layout kartu dengan Flexbox dan styling harga coret.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-content">
+        <p>Email: <a href="mailto:storedaffa92@gmail.com">storedaffa92@gmail.com</a></p>
+        <p>Phone: <a href="tel:+6281410699685">0814-1069-9685</a></p>
+        <form>
+          <label for="nama">Nama:</label>
+          <input type="text" id="nama" name="nama" autocomplete="name" required>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+
+          <label for="pesan">Pesan:</label>
+          <textarea id="pesan" name="pesan" rows="5" required></textarea>
+
+          <button type="submit">Kirim</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
     <p>&copy; 2026 Ahmad Musyaffa Muzakir</p>
   </footer>
 </body>

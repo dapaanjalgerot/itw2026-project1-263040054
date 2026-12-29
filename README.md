@@ -9,7 +9,7 @@ Website ini dikembangkan sebagai media untuk menampilkan profil pribadi sekaligu
 Portofolio Ahmad Musyaffa Muzakir
 Website portofolio saya sebagai mahasiswa semester 1 Teknik Informatika, dibuat dengan HTML dan CSS.
 
-Lihat website:
+Lihat website:https://dapaanjalgerot.github.io/itw2026-project1-263040054/
 Isi Website
 About: perkenalan diri
 Skills: keahlian saya

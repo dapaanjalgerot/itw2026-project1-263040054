@@ -1,4 +1,7 @@
-
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
 :root {
   --warna-utama: #1e293b;
   --warna-border: #cbd5e1;
@@ -41,10 +44,6 @@ body {
   height: 150px;
   border-radius: 50%;
   object-fit: cover;
-}
-
-.paragraf{
-  text-align: center;
 }
 
 section {

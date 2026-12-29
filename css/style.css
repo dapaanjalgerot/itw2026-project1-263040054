@@ -1,3 +1,4 @@
+
 :root {
   --warna-utama: #1e293b;
   --warna-border: #cbd5e1;
@@ -8,9 +9,10 @@ html {
 }
 
 
+
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: arial, sans-serif;
 }
 
 .hero-header {
@@ -20,6 +22,7 @@ body {
   padding: 40px;
 }
 
+
 .nav-links {
   list-style: none;
   display: flex;
@@ -28,7 +31,7 @@ body {
   padding: 0;
 }
 
-.nav-links a{
+.nav-links a {
   color: white;
   text-decoration: none;
 }
@@ -52,7 +55,7 @@ h2 {
 }
 
 .projects-content {
-  display: grid;
+  display:grid;
   gap: 20px;
 }
 
@@ -61,7 +64,8 @@ h2 {
   border-radius: 12px;
   padding: 20px;
   margin-bottom: 20px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+
 }
 
 .project-image {
@@ -71,10 +75,7 @@ h2 {
   display: block;
 }
 
-.project-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-}
+
 
 .hero-content {
   display: flex;
@@ -84,6 +85,7 @@ h2 {
   gap: 20px;
   animation: muncul 0.8s ease;
 }
+
 
 .skills-content ul {
   list-style: none;
@@ -135,36 +137,7 @@ button:hover {
   opacity: 0.9;
 }
 
-@keyframes muncul {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
 
-@media (max-width: 600px) {
-  .hero-header {
-    padding: 20px;
-  }
-
-  .nav-links {
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-
-  .profile-image {
-    width: 100px;
-    height: 100px;
-  }
-
-  section {
-    padding: 20px 16px;
-  }
-}
 
 .nav-links a:hover {
   color: #38bdf8;

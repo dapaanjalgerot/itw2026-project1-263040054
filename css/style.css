@@ -167,3 +167,23 @@ button:hover {
   }
 }
 
+@media (max-width: 600px) {
+  .hero-header {
+    padding: 24px 16px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .profile-image {
+    width: 110px;
+    height: 110px;
+  }
+
+  section {
+    padding: 28px 16px;
+  }
+}
+

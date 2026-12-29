@@ -1,7 +1,4 @@
-* {
-  margin: 0;
-  box-sizing: border-box;
-}
+
 :root {
   --warna-utama: #1e293b;
   --warna-border: #cbd5e1;
@@ -155,16 +152,6 @@ button:hover {
   color: #00b3ff;
 }
 
-@keyframes muncul {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
 
 @media (max-width: 600px) {
   .hero-header {
@@ -185,4 +172,3 @@ button:hover {
     padding: 28px 16px;
   }
 }
-
